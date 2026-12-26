@@ -1,0 +1,1 @@
+Walks a directory glob of OpenAPI and env template files to expose endpoint counts as Prometheus metrics with strict non-zero exit codes on errors.
